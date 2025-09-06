@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+
+
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  
+  --color-secondary: ;
+
+   --color-base-100: #ffffff;
+  --color-base-200: #6B7280;
+  --color-base-300: oklch(92% 0.04 240);
+
+  --color-primary: #00A98F;
+  --color-primary-content: #58b49d;
+  --color-secondary: #FF7F50;
+  /* --color-secondary-content: ; */
+  --color-success: #16a34a;
+  --color-warning: #dc2626;
+
+}
+
+
+.roboto-font {
+      font-family: "Roboto Serif", serif;
+}
+.oswald-font {
+      font-family: "Oswald", sans-serif;
+}
+
+body {
+    font-family: "Roboto Serif", serif;
+}
+h1 {
+  color: #00A98F;
+    font-family: "Oswald", sans-serif;
+}
+/* h2 {
+  
+  font-family: "Oswald", sans-serif;
+} */
